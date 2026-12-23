@@ -1,5 +1,7 @@
 # 星瑤GitHub验证（离线版）
 
+> 📱 可直接下载安装：[星瑤GitHub验证 v1.0 APK](https://github.com/YVMENGXINGYAO/xingyao-github-yanzheng/releases/download/v1.0/xingyao-github-yanzheng.apk)
+
 一个纯本地运行的 GitHub 双重验证（2FA）管理工具，使用 Flutter 开发。
 **不需要网络、不需要注册账号、不上传任何数据**——装上就能用。
 
