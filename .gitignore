@@ -1,0 +1,60 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication / Obfuscation
+app.*.symbols
+app.*.map.json
+
+# Android Studio build artifacts
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Widget Preview related
+.widget_preview/
+
+# Local SDK toolchain (8.5GB, never commit)
+/.toolchain/
+
+# Deprecated cloud-sync version artifacts
+/GitHub2FA-Manager-v2.apk
+/SUPABASE_SETUP.md
+
+# Temporary icon processing artifacts
+/processed_image_*.png
+
+# WorkBuddy internal logs
+/.workbuddy/
+
+# WorkBuddy internal logs
+/.workbuddy/
